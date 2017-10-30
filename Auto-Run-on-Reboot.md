@@ -39,13 +39,19 @@ Move the binary to `/usr/local/bin/cloud-torrent`
 
 ### CentOS
 * Run on Reboot
+
     `chmod +x /etc/rc.d/rc.local`
+
     `echo /usr/local/bin/cloud-torrent --port 8080 --config-path /root/cloud-torrent.json --title "Cloud Torrent" --log --auth "user:password" >>chmod +x /etc/rc.d/rc.local`
 
 * shutdown cloud-torrent(clout-torrent need running)
+
     `eval $(ps -ef | grep cloud-torrent | grep -v grep | awk '{print "kill "$2}')`
 * check cloud-torrent status
+
     `ps -ef | grep 'cloud-torrent' | grep -v 'grep' | awk '{print $2}'`
+
     `if have result ,service is running`
 * Debian like CentOS set
+
 *Documentation not written - please contribute!*
