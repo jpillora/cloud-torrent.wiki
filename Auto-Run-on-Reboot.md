@@ -10,7 +10,7 @@ Move the binary to `/usr/local/bin/cloud-torrent`
 
 1. Create a new service file:
 
-    `/usr/lib/systemd/system/cloud-torrent.service`
+    `/etc/systemd/system/cloud-torrent.service`
 
     ```
     [Unit]
