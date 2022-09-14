@@ -2,6 +2,12 @@
 
 First, download the binary for your operating system. Next, register a new service to run `cloud-torrent` on boot
 
+### Windows
+
+[Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+
+
+
 ### Ubuntu
 
 Move the binary to `/usr/local/bin/cloud-torrent`
@@ -9,6 +15,7 @@ Move the binary to `/usr/local/bin/cloud-torrent`
 #### systemd
 
 1. Create a new service file:
+
 
     `/etc/systemd/system/cloud-torrent.service`
 
