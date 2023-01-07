@@ -4,7 +4,7 @@ First, download the binary for your operating system. Next, register a new servi
 
 ### Windows
 
-[Download installer](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip)
+[Download installer](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
 
 
 
