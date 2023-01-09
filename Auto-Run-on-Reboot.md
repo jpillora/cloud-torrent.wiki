@@ -2,12 +2,6 @@
 
 First, download the binary for your operating system. Next, register a new service to run `cloud-torrent` on boot
 
-### Windows
-
-[Download installer](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
-
-
-
 ### Ubuntu
 
 Move the binary to `/usr/local/bin/cloud-torrent`
